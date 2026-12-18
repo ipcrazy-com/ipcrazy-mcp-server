@@ -1,0 +1,42 @@
+{
+  "name": "@ipcrazy/mcp-server",
+  "version": "1.0.0",
+  "description": "Official IPCrazy Agent Skill and local stdio MCP server for managing dynamic residential & static ISP proxies.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "bin": {
+    "ipcrazy-mcp": "./bin/ipcrazy-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skill/",
+    "bundle-manifest.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "setup": "node bin/ipcrazy-mcp.mjs --setup"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-skill",
+    "ipcrazy",
+    "residential-proxy",
+    "static-isp-proxy",
+    "claude-code",
+    "codex",
+    "cursor"
+  ],
+  "author": "IPCrazy <hi@ipcrazy.com>",
+  "license": "MIT",
+  "homepage": "https://ipcrazy.com/dashboard/integrations/agent",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ipcrazy-com/ipcrazy-mcp-server.git"
+  }
+}

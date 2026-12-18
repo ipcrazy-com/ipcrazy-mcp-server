@@ -1,0 +1,43 @@
+{
+  "name": "@ipcrazy/mcp-server",
+  "version": "1.0.0",
+  "serverName": "ipcrazy-mcp",
+  "defaultOrigin": "https://ipcrazy.com",
+  "mcpEndpointPath": "/api/v1/mcp",
+  "env": {
+    "origin": "IPCRAZY_API_ORIGIN",
+    "apiKey": "IPCRAZY_API_KEY"
+  },
+  "skill": {
+    "name": "ipcrazy-proxy",
+    "entry": "skill/SKILL.md",
+    "references": [
+      "skill/references/tools.md",
+      "skill/references/safety-rules.md"
+    ]
+  },
+  "tools": [
+    { "name": "getDashboardSummary", "group": "Account & wallet", "access": "read" },
+    { "name": "getWalletBalance", "group": "Account & wallet", "access": "read" },
+    { "name": "listWalletTransactions", "group": "Account & wallet", "access": "read" },
+    { "name": "listDynamicOverview", "group": "Dynamic residential", "access": "read" },
+    { "name": "listDynamicRegions", "group": "Dynamic residential", "access": "read" },
+    { "name": "listDynamicDailyUsage", "group": "Dynamic residential", "access": "read" },
+    { "name": "generateDynamicProxyCredentials", "group": "Dynamic residential", "access": "read" },
+    { "name": "getDynamicAutoRefill", "group": "Dynamic residential", "access": "read" },
+    { "name": "createDynamicSubaccount", "group": "Dynamic residential", "access": "write" },
+    { "name": "updateDynamicSubaccount", "group": "Dynamic residential", "access": "write" },
+    { "name": "updateDynamicAutoRefill", "group": "Dynamic residential", "access": "write" },
+    { "name": "getStoreCatalog", "group": "Catalog, quotes & orders", "access": "read" },
+    { "name": "getStaticInventory", "group": "Catalog, quotes & orders", "access": "read" },
+    { "name": "quoteStoreOrder", "group": "Catalog, quotes & orders", "access": "read" },
+    { "name": "listOrders", "group": "Catalog, quotes & orders", "access": "read" },
+    { "name": "getOrderDetail", "group": "Catalog, quotes & orders", "access": "read" },
+    { "name": "checkoutStoreOrder", "group": "Catalog, quotes & orders", "access": "write" },
+    { "name": "listStaticResources", "group": "Static ISP & renewals", "access": "read" },
+    { "name": "getStaticProxyCredentials", "group": "Static ISP & renewals", "access": "read" },
+    { "name": "getStaticRenewalForecast", "group": "Static ISP & renewals", "access": "read" },
+    { "name": "setStaticAutoRenew", "group": "Static ISP & renewals", "access": "write" },
+    { "name": "setStaticResourceNote", "group": "Static ISP & renewals", "access": "write" }
+  ]
+}
