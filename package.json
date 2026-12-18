@@ -7,7 +7,7 @@
     "node": ">=20.11.0"
   },
   "bin": {
-    "ipcrazy-mcp": "./bin/ipcrazy-mcp.mjs"
+    "ipcrazy-mcp": "bin/ipcrazy-mcp.mjs"
   },
   "files": [
     "bin/",
@@ -37,6 +37,6 @@
   "homepage": "https://ipcrazy.com/dashboard/integrations/agent",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ipcrazy-com/ipcrazy-mcp-server.git"
+    "url": "git+https://github.com/ipcrazy-com/ipcrazy-mcp-server.git"
   }
 }
