@@ -1,5 +1,6 @@
 {
   "name": "@ipcrazy/mcp-server",
+  "mcpName": "com.ipcrazy/mcp-server",
   "version": "1.0.0",
   "description": "Official IPCrazy Agent Skill and local stdio MCP server for managing dynamic residential & static ISP proxies.",
   "type": "module",

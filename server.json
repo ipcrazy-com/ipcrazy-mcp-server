@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ipcrazy/mcp-server",
+  "title": "IPCrazy Proxy Network",
+  "description": "Manage global dynamic residential (229+ geos) and static ISP proxies via HTTP(S) & SOCKS5.",
+  "websiteUrl": "https://ipcrazy.com/dashboard/integrations/agent",
+  "repository": {
+    "url": "https://github.com/ipcrazy-com/ipcrazy-mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ipcrazy.com/api/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your IPCrazy API key (format: Bearer ipc_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
