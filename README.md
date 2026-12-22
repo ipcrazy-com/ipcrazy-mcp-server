@@ -329,6 +329,7 @@ npm run setup
 ## Links & Support
 
 - **Website:** [https://ipcrazy.com](https://ipcrazy.com)
+- **Chrome Extension (Manifest V3):** [IPCrazy Proxy on Chrome Web Store](https://chromewebstore.google.com/detail/ipcrazy-proxy/gconplafmabijincjjiocmlkbgilenoh) ([Overview](https://ipcrazy.com/chrome-extension) · [GitHub](https://github.com/ipcrazy-com/ipcrazy-proxy-extension))
 - **Documentation:** [https://docs.ipcrazy.com](https://docs.ipcrazy.com)
 - **Agent & MCP Dashboard:** [https://ipcrazy.com/dashboard/integrations/agent](https://ipcrazy.com/dashboard/integrations/agent)
 - **X (Twitter):** [https://x.com/IPCrazy_com](https://x.com/IPCrazy_com)

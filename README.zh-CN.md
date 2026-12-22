@@ -329,6 +329,7 @@ npm run setup
 ## 相关链接
 
 - **官方网站**：[https://ipcrazy.com](https://ipcrazy.com)
+- **官方 Chrome 代理插件**：[IPCrazy Proxy（Chrome 应用商店）](https://chromewebstore.google.com/detail/ipcrazy-proxy/gconplafmabijincjjiocmlkbgilenoh)（[功能介绍](https://ipcrazy.com/zh/chrome-extension) · [GitHub](https://github.com/ipcrazy-com/ipcrazy-proxy-extension)）
 - **产品文档**：[https://docs.ipcrazy.com](https://docs.ipcrazy.com)
 - **Agent 与 MCP 集成控制台**：[https://ipcrazy.com/dashboard/integrations/agent](https://ipcrazy.com/dashboard/integrations/agent)
 - **X (Twitter)**：[https://x.com/IPCrazy_com](https://x.com/IPCrazy_com)
